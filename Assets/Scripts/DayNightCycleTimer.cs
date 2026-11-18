@@ -2,7 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 public class DayNightCycleTimer : MonoBehaviour
 {
-    public float timerStart;
+     public float timerStart;
    public float timerBetween;
    bool day = true;
     void Start()
