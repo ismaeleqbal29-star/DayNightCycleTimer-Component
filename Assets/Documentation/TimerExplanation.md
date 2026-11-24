@@ -50,3 +50,24 @@ void DayNightTimer()
     }
 ```
 As far as I know, this component seems to be done for now unless I have some problems with it later down the line.
+
+## Updated Code
+The Timer has been updated so when day and night is triggered, it activates a `Unity Event` which will allow it to be used with other components later down the line. So now the `DayNightTimer` method looks like this:
+
+```.cs
+void DayNightTimer()
+    {
+        day = !day;
+        if (day)
+        {
+         Debug.Log("day");
+            onDay?.Invoke();
+        }
+        else
+        {
+            Debug.Log("night");
+            onNight?.Invoke();
+        }
+    }
+```
+Other than that I think it is done.

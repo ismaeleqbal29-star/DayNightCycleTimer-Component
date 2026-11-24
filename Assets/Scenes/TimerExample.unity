@@ -371,6 +371,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DayNightCycleTimer
   timerStart: 2
   timerBetween: 2
+  day: 1
 --- !u!4 &1124023720
 Transform:
   m_ObjectHideFlags: 0

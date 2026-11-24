@@ -1,9 +1,15 @@
 using UnityEngine;
+using UnityEngine.Events;
 using System.Collections.Generic;
 public class DayNightCycleTimer : MonoBehaviour
 {
      public float timerStart;
    public float timerBetween;
+
+   [SerializeField]
+   private UnityEvent onNight;
+   [SerializeField]
+   private UnityEvent onDay;
    bool day = true;
     void Start()
     {
@@ -15,12 +21,13 @@ public class DayNightCycleTimer : MonoBehaviour
         day = !day;
         if (day)
         {
-        Debug.Log("day");
-            
+         Debug.Log("day");
+            onDay?.Invoke();
         }
         else
         {
             Debug.Log("night");
+            onNight?.Invoke();
         }
     }
 
