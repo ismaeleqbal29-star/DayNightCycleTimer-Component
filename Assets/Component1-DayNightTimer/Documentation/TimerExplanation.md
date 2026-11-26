@@ -1,10 +1,10 @@
 # Component 1 - Timer
 This Pakackge contains a component that calls a function every set amount of time and the function will either be true or false alternating.
 ## Example Scene
-Open the scene `ExampleTimer` in the `Scenes` folder. This shows an object with a script on it that calls a funtion every x amount of time.
+Open the scene `ExampleTimer` in the `Scenes` folder which is inside of the `Component1-DayNightTimer` folder . This shows an object with a script on it that calls a funtion every x amount of time.
 ## Scripts
 ### DayNightCycleTimer
-This script is a very simple script that uses the function `InvokeRepeating` to repeat a function at a set interval until turned off.
+This script is found inside of the `scripts` folder which is inside the `Component1-DayNightTimer` folder. It is a very simple script that uses the function `InvokeRepeating` to repeat a function at a set interval until turned off.
 When used inside of the script, it is used in `void Start` and after writing `InvokeRepeating`, you then write the name of the function you wish to call and then the time you wait before first calling it and then the interval between repeating the function as shown below:
 
 ```.cs
@@ -70,4 +70,4 @@ void DayNightTimer()
         }
     }
 ```
-Other than that I think it is done.
+The only other thing left to do is put the script onto an object in Unity and then adjust the timer values inside the inspector.
