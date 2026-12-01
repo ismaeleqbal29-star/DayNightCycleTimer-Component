@@ -1,7 +1,7 @@
 # Component 1 - Timer
 This Pakackge contains a component that calls a function every set amount of time and the function will either be true or false alternating.
 ## Example Scene
-Open the scene `ExampleTimer` in the `Scenes` folder which is inside of the `Component1-DayNightTimer` folder . This shows an object with a script on it that calls a funtion every x amount of time.
+Open the scene `ExampleForTimer` in the `Scenes` folder which is inside of the `Component1-DayNightTimer` folder . This shows an object with a script on it that calls a funtion every x amount of time.
 ## Scripts
 ### DayNightCycleTimer
 This script is found inside of the `scripts` folder which is inside the `Component1-DayNightTimer` folder. It is a very simple script that uses the function `InvokeRepeating` to repeat a function at a set interval until turned off.
