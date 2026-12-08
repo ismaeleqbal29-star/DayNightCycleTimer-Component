@@ -58,3 +58,6 @@ void DayNightTimer()
     }
 ```
 This means that when either day or night is called, they can call another function if needed.
+
+## How to use
+Just apply the script to an empty game object, in my case, I attached it to a game object called `Timer`, you can then attach other scripts or game objects, into the events as needed, in this specific project, it isn't demonstrated but is demonstrated in other projects, the only way to see this script working is in the console, if working properly, every (in my case) 2 seconds, a message will appear in the console, alternating between day and night.
