@@ -6,10 +6,8 @@ public class DayNightCycleTimer : MonoBehaviour
      public float timerStart;
    public float timerBetween;
 
-   [SerializeField]
-   private UnityEvent onNight;
-   [SerializeField]
-   private UnityEvent onDay;
+   [SerializeField] private UnityEvent onNight;
+   [SerializeField] private UnityEvent onDay;
    bool day = true;
     void Start()
     {
