@@ -1,5 +1,5 @@
-# Component 1 - Timer
-This Pakackge contains a component that calls a function every set amount of time and the function will either be true or false alternating.
+# In Depth Explanation
+This doc contains a slightly more in depth explanation to the code, showcasing my process on how I coded this component.
 ## Example Scene
 Open the scene `ExampleForTimer` in the `Scenes` folder which is inside of the `Component1-DayNightTimer` folder . This shows an object with a script on it that calls a funtion every x amount of time.
 ## Scripts
