@@ -2,7 +2,7 @@
 ## What is it?
 This is a component package that contains a script called `DayNightCycleTimer`, what this script does is that every set amount of time, it will call a function, either day or night and alternate between the two infinitly or until a function is called to stop it.
 
-[Note]
+>[!Note]
 The function that is called is only one function called `Day`, what makes it alternate between day and night is that, the script alternatively switches between true and false. Making it seem that it is two functions when in reality it is only one.
 
 ## How it works?
@@ -65,5 +65,5 @@ Just apply the script to an empty game object, in my case, I attached it to a ga
 ## How to expand
 This timer could be expanded to add other functions to it as currently it only has what is essentially an on off switch between day and night, or it could be limited to just one function, depending on your need for it, this was coded to be as simple as possible, making great use of `InvokeRepeating`.
 
-[Note]
+>[!Note]
 See InDepthDoc for more info on the code itself.
